@@ -1,4 +1,3 @@
-Welcome to the zm wiki!
-
+ZM - Zero Make
 
 Status: prototype - some bugs left.
